@@ -6,7 +6,11 @@ https://github.com/lindahua/Devectorize.jl
 
 ## `@fastmath`
 
-## `@simd`
+## `@inbounds`
 
 ## `@inline`
+
+## `@simd`
+
+
  
