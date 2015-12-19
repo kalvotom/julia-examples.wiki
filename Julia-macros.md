@@ -10,6 +10,8 @@ https://github.com/lindahua/Devectorize.jl
 
 ## `@inline`
 
+http://docs.julialang.org/en/latest/devdocs/meta/
+
 ## `@simd`
 
 
